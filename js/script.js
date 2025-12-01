@@ -1,6 +1,8 @@
 let vetor=[];
 console.log(vetor)
 
+const CAMPO = "campo";
+
 function adicionar() {
      let valor= getCampo();
      console.log(valor)
@@ -8,12 +10,12 @@ function adicionar() {
      console.log(vetor)
      limparCampo();
      setCursor();
-   
+     imprimirNatela();
     
 }
 
 function getCampo() {
-   return document.getElementById("campo").value;
+   return document.getElementById(CAMPO).value;
 
 }
 
@@ -22,9 +24,19 @@ function getCampo() {
  }
 
 function limparCampo() {
-   document.getElementById("campo").value = "";
+   document.getElementById(CAMPO).value = "";
 }
 
 function setCursor() {
-   document.getElementById("campo").focus();
+   document.getElementById(CAMPO).focus();
+}
+
+function imprimirNatela() {
+
+   const campo = document.getElementById("lista");
+   console.log("================================");
+   console.log("lista")
+   console.log("===============================");
+
+
 }
